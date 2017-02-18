@@ -2,6 +2,7 @@
 # Simple Router, declare routes and start your application !
 ## Installation
 Just download and put Router.php in your /class folder !
+Put .htaccess in website root.
 Include the file !
 ## Declaring routes
 ### Without URL parameter
